@@ -369,6 +369,7 @@ This tool is intended for **authorized security testing only**. Always obtain pr
 
 - [Nikto](https://github.com/sullo/nikto) - Web server scanner
 - [Gobuster](https://github.com/OJ/gobuster) - Directory brute-forcer
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Vulnerability scanner
 - [SQLMap](https://github.com/sqlmapproject/sqlmap) - SQL injection tool
 - [XSStrike](https://github.com/s0md3v/XSStrike) - XSS detection
